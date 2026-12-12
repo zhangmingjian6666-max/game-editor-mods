@@ -1,0 +1,30 @@
+{
+  "id": "full-pack",
+  "name": "RPG Maker · 全能包",
+  "engine": "rpgmaker-mv",
+  "target": "save",
+  "version": "1.0.0",
+  "author": "官方示例",
+  "description": "钱 + 物品 99 + 全开关 + 角色 99 级",
+  "tags": [
+    "综合"
+  ],
+  "actions": [
+    {
+      "type": "money",
+      "value": 9999999
+    },
+    {
+      "type": "item_all",
+      "count": 99
+    },
+    {
+      "type": "switches_all",
+      "value": true
+    },
+    {
+      "type": "actor_level",
+      "level": 99
+    }
+  ]
+}
