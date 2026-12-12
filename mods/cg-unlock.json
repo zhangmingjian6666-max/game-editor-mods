@@ -1,0 +1,23 @@
+{
+  "id": "cg-unlock",
+  "name": "RPG Maker · 全开关 + CG/回想解锁",
+  "engine": "rpgmaker-mv",
+  "target": "save",
+  "version": "1.0.0",
+  "author": "官方示例",
+  "description": "所有开关置为开 + 按名字关键词解锁 CG/画廊/回想（黄油通用套路）",
+  "tags": [
+    "解锁",
+    "CG",
+    "回想"
+  ],
+  "actions": [
+    {
+      "type": "switches_all",
+      "value": true
+    },
+    {
+      "type": "unlock_keywords"
+    }
+  ]
+}
