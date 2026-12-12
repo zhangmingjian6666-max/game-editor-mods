@@ -1,0 +1,28 @@
+{
+  "id": "live-god",
+  "name": "MV/MZ · 实时上帝模式 + 3 倍速",
+  "engine": "rpgmaker-mv",
+  "target": "live",
+  "version": "1.0.0",
+  "author": "官方示例",
+  "description": "给运行中的游戏用：锁血锁蓝 + 3 倍速 + 钱拉满",
+  "tags": [
+    "实时",
+    "锁血",
+    "加速"
+  ],
+  "actions": [
+    {
+      "type": "live_god",
+      "on": true
+    },
+    {
+      "type": "live_speed",
+      "value": 3
+    },
+    {
+      "type": "live_money",
+      "value": 9999999
+    }
+  ]
+}
