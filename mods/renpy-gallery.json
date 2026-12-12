@@ -1,0 +1,18 @@
+{
+  "id": "renpy-gallery",
+  "name": "Ren'Py · 画廊/回想解锁",
+  "engine": "renpy",
+  "target": "save",
+  "version": "1.0.0",
+  "author": "官方示例",
+  "description": "把 persistent 里名字带 gallery/cg/seen/unlock 的开关全部置开",
+  "tags": [
+    "RenPy",
+    "画廊"
+  ],
+  "actions": [
+    {
+      "type": "renpy_unlock"
+    }
+  ]
+}
