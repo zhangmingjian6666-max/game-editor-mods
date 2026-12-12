@@ -1,0 +1,89 @@
+{
+  "app": "game_editor",
+  "format": 1,
+  "latest": {
+    "version": "1.1.0",
+    "notes": "还没有发布软件更新包。等你有新版 zip 时，把它传上来，改这里并填 url/sha256/size。",
+    "url": "",
+    "sha256": "",
+    "size": 0
+  },
+  "mods": [
+    {
+      "id": "cg-unlock",
+      "name": "RPG Maker · 全开关 + CG/回想解锁",
+      "engine": "rpgmaker-mv",
+      "target": "save",
+      "version": "1.0.0",
+      "author": "官方示例",
+      "description": "所有开关置为开 + 按名字关键词解锁 CG/画廊/回想（黄油通用套路）",
+      "url": "mods/cg-unlock.json",
+      "sha256": "a734cd1ae80472e3c9935d6ac683a556846a44a58bf3e752efe72da6b857119b",
+      "tags": [
+        "解锁",
+        "CG",
+        "回想"
+      ]
+    },
+    {
+      "id": "full-pack",
+      "name": "RPG Maker · 全能包",
+      "engine": "rpgmaker-mv",
+      "target": "save",
+      "version": "1.0.0",
+      "author": "官方示例",
+      "description": "钱 + 物品 99 + 全开关 + 角色 99 级",
+      "url": "mods/full-pack.json",
+      "sha256": "31b78a6ceb7763aceefceb47e595d01a353b4008cbc3749c4b77e278b85fd155",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "live-god",
+      "name": "MV/MZ · 实时上帝模式 + 3 倍速",
+      "engine": "rpgmaker-mv",
+      "target": "live",
+      "version": "1.0.0",
+      "author": "官方示例",
+      "description": "给运行中的游戏用：锁血锁蓝 + 3 倍速 + 钱拉满",
+      "url": "mods/live-god.json",
+      "sha256": "770d2b87953ea5de0badeb78aa1f29c571f3c172170dbaf5c7f2951f872e3267",
+      "tags": [
+        "实时",
+        "锁血",
+        "加速"
+      ]
+    },
+    {
+      "id": "money-max",
+      "name": "通用 · 金钱 MAX",
+      "engine": "any",
+      "target": "save",
+      "version": "1.0.0",
+      "author": "官方示例",
+      "description": "把金钱改成 999 万（RPG Maker 存档直接改 _gold；Ren'Py 按 money/gold 关键词找）",
+      "url": "mods/money-max.json",
+      "sha256": "eed7de8334e8b8a65f4f78e658c28804c1f7c427d75b84e7a4caf870bfdd30dc",
+      "tags": [
+        "金钱",
+        "通用"
+      ]
+    },
+    {
+      "id": "renpy-gallery",
+      "name": "Ren'Py · 画廊/回想解锁",
+      "engine": "renpy",
+      "target": "save",
+      "version": "1.0.0",
+      "author": "官方示例",
+      "description": "把 persistent 里名字带 gallery/cg/seen/unlock 的开关全部置开",
+      "url": "mods/renpy-gallery.json",
+      "sha256": "8dd2e38fb30dc4796df264f2d797c0e3592c59367ce7b9a6d3f43ec36dcab604",
+      "tags": [
+        "RenPy",
+        "画廊"
+      ]
+    }
+  ]
+}
