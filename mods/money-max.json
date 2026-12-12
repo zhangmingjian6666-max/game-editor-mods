@@ -1,0 +1,19 @@
+{
+  "id": "money-max",
+  "name": "通用 · 金钱 MAX",
+  "engine": "any",
+  "target": "save",
+  "version": "1.0.0",
+  "author": "官方示例",
+  "description": "把金钱改成 999 万（RPG Maker 存档直接改 _gold；Ren'Py 按 money/gold 关键词找）",
+  "tags": [
+    "金钱",
+    "通用"
+  ],
+  "actions": [
+    {
+      "type": "money",
+      "value": 9999999
+    }
+  ]
+}
